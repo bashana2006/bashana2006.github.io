@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Bashana Mihindupriya</title>
+  <meta name="description" content="Buy ready-made poster designs by Bashana Mihindupriya, or request custom logo, poster, social media and web design work.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Shop | Bashana Mihindupriya">
+  <meta property="og:description" content="Ready-made designs and custom design work by Bashana Mihindupriya.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/celestia-today.webp">
+  <script>document.documentElement.className="js";</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body class="shop-page">
+
+  <div class="loader" id="loader" aria-hidden="true"></div>
+
+  <header class="bar" id="bar">
+    <a class="bar__logo" href="index.html" aria-label="Bashana Mihindupriya, back to the portfolio">
+      <img src="assets/img/signature-white.png" alt="Bashana Mihindupriya" width="1400" height="254">
+    </a>
+    <div class="bar__actions">
+      <a class="bar__link" href="index.html">Portfolio</a>
+      <button class="btn btn--small" id="cartBtn" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M1.5 2h2l1.6 8.5h7.4L14 4.5H4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/><circle cx="6" cy="13.3" r="1" fill="currentColor"/><circle cx="11.5" cy="13.3" r="1" fill="currentColor"/></svg>
+        <span>Cart <b class="cart-count" id="cartCount">0</b></span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-btn__text">Menu</span>
+        <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <nav class="menu" id="menu" aria-label="Sections">
+    <ul class="menu__list">
+      <li><a href="index.html#home"><span>Home</span></a></li>
+      <li><a href="index.html#about"><span>About me</span></a></li>
+      <li><a href="index.html#services"><span>Services</span></a></li>
+      <li><a href="index.html#portfolio"><span>Portfolio</span></a></li>
+      <li><a href="index.html#photography"><span>Photography</span></a></li>
+      <li><a href="index.html#skills"><span>Skills</span></a></li>
+      <li><a href="index.html#experience"><span>Experience</span></a></li>
+      <li><a href="index.html#contact"><span>Contact</span></a></li>
+      <li><a href="shop.html" aria-current="page" data-menu-close><span>Shop</span></a></li>
+    </ul>
+    <div class="menu__foot">
+      <a href="mailto:bashana2006@gmail.com">bashana2006@gmail.com</a>
+      <a href="tel:+94775648363">077 564 8363</a>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- Opening -->
+    <section class="shop-hero on-ink" id="shopHero" aria-labelledby="shopWord">
+      <div class="shop-hero__inner" id="shopHeroInner">
+        <h1 class="shop-hero__word" id="shopWord">
+          <span class="line"><span class="line__in">Shop</span></span>
+        </h1>
+        <div class="shop-hero__foot">
+          <p class="shop-hero__tag">Designs by Bashana Mihindupriya, ready to download.</p>
+          <p class="shop-hero__note">Ready-made posters, and custom work made to order.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ready-made designs -->
+    <section class="designs on-paper" id="designs" aria-labelledby="designsTitle">
+      <div class="designs__head">
+        <h2 class="sec-title" id="designsTitle"><span class="mask"><span>Ready-made designs</span></span></h2>
+        <p class="designs__intro">Digital files, delivered to you after payment.</p>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- Custom work -->
+    <section class="custom on-ink" id="custom" aria-labelledby="customTitle">
+      <div class="custom__head">
+        <h2 class="sec-title" id="customTitle"><span class="mask"><span>Made to order</span></span></h2>
+        <p class="custom__intro">Tell Bashana what you need and get a quote. Each request opens a WhatsApp message with the details filled in.</p>
+      </div>
+      <ol class="projects" id="customList"></ol>
+    </section>
+
+    <!-- How it works (a real sequence, so it is numbered) -->
+    <section class="how on-paper" id="how" aria-labelledby="howTitle">
+      <h2 class="sec-title" id="howTitle"><span class="mask"><span>How ordering works</span></span></h2>
+      <div class="steps-wrap" id="steps">
+      <span class="steps__line" aria-hidden="true"><i id="stepsFill"></i></span>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n stretch" aria-hidden="true">1</span>
+          <h3>Choose</h3>
+          <p>Add designs to your cart, or request a quote for custom work.</p>
+        </li>
+        <li class="step">
+          <span class="step__n stretch" aria-hidden="true">2</span>
+          <h3>Send your order</h3>
+          <p>Your cart becomes a WhatsApp message to Bashana, or an email if you prefer.</p>
+        </li>
+        <li class="step">
+          <span class="step__n stretch" aria-hidden="true">3</span>
+          <h3>Pay and receive</h3>
+          <p id="stepNote">Bashana replies with payment details. Files are sent once payment is confirmed.</p>
+        </li>
+      </ol>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="contact on-ink" id="contact" aria-label="Contact">
+      <div class="contact__inner" id="contactInner">
+        <a class="contact__mail stretch" id="contactMail" href="mailto:bashana2006@gmail.com"><span class="line__in">bashana2006@gmail.com</span></a>
+        <div class="contact__grid">
+          <dl class="contact__list">
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/94775648363" rel="noopener" target="_blank">077 564 8363</a></dd></div>
+            <div><dt>Portfolio</dt><dd><a href="index.html">Back to the portfolio</a></dd></div>
+          </dl>
+          <div class="contact__cv">
+            <a class="btn btn--big" href="assets/files/Bashana-Mihindupriya-CV.pdf" download="Bashana-Mihindupriya-CV.pdf">
+              <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 14h12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+        </div>
+        <footer class="foot">
+          <img src="assets/img/signature-white.png" alt="Bashana Mihindupriya" width="1400" height="254">
+          <p>Graphic Design • Photography • Web Development</p>
+          <p class="foot__small">© 2026 Bashana Mihindupriya</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Overlays -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <div class="view on-paper" id="view" role="dialog" aria-modal="true" aria-labelledby="viewTitle" aria-hidden="true" data-lenis-prevent>
+    <button class="close" type="button" data-close>Close</button>
+    <div class="view__img"><img id="viewImg" src="" alt="" width="1200" height="1200"></div>
+    <div class="view__info">
+      <p class="view__series" id="viewSeries"></p>
+      <h2 class="view__title stretch" id="viewTitle"></h2>
+      <p class="view__price" id="viewPrice"></p>
+      <p class="view__blurb" id="viewBlurb"></p>
+      <dl class="view__facts">
+        <div><dt>Format</dt><dd id="viewFormat"></dd></div>
+        <div><dt>Delivery</dt><dd>Sent on WhatsApp or email after payment</dd></div>
+        <div><dt>Use</dt><dd id="viewUse"></dd></div>
+      </dl>
+      <div class="view__actions">
+        <button class="btn btn--big" type="button" id="viewAdd">Add to cart</button>
+        <a class="view__link" id="viewPay" href="#" rel="noopener" target="_blank" hidden>Pay online</a>
+        <a class="view__link" id="viewAsk" href="#" rel="noopener" target="_blank">Ask a question on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="drawer on-ink" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" data-lenis-prevent>
+    <div class="drawer__head">
+      <h2 class="drawer__title" id="drawerTitle">Your cart</h2>
+      <button class="close" type="button" data-close>Close</button>
+    </div>
+    <div class="drawer__body">
+      <p class="drawer__empty" id="cartEmpty">Your cart is empty. Add a design to start an order.</p>
+      <ul class="lines" id="cartLines"></ul>
+    </div>
+    <form class="drawer__foot" id="orderForm" novalidate>
+      <p class="total"><span>Total</span><strong id="cartTotal">LKR 0</strong></p>
+      <label class="field"><span>Your name</span><input id="orderName" name="name" type="text" autocomplete="name" required></label>
+      <p class="field__err" id="nameErr" role="alert" hidden>Enter your name so Bashana knows who to reply to.</p>
+      <label class="field"><span>Note (optional)</span><textarea id="orderNote" name="note" rows="2"></textarea></label>
+      <a class="btn btn--big btn--solid" id="orderWa" href="#" rel="noopener" target="_blank">Order on WhatsApp</a>
+      <a class="btn" id="orderMail" href="#">Order by email</a>
+      <p class="drawer__note" id="deliveryNote"></p>
+    </form>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/gsap.min.js" defer></script>
+  <script src="assets/js/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/lenis.min.js" defer></script>
+  <script src="assets/js/products.js" defer></script>
+  <script src="assets/js/shop.js" defer></script>
+</body>
+</html>
